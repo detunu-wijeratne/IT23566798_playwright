@@ -1,7 +1,6 @@
 #  ITPM Assignment 1 - Singlish to Sinhala Transliteration Testing
-##  Student Name: Wijeratne W.M.D.N
-
-##  Registration Number: IT23566798
+###  Student Name: Wijeratne W.M.D.N
+###  Registration Number: IT23566798
 
 ##  Project Description
 
@@ -84,7 +83,7 @@ playwright install
 ### 🔹 For Chat Translator
 
 ```
-py test_automation.py --excel "test_automation/Assignment 1 - Test cases.xlsx" --url "https://www.pixelssuite.com/chat-translator" --wait-ms 5000 --type-delay-ms 80 --slow-mo-ms 800 --save-every 1 --keep-open
+py test_automation.py --excel "it23566798_test_automation/it23566798_Assignment 1 - Test cases.xlsx" --url "https://www.pixelssuite.com/chat-translator" --wait-ms 5000 --type-delay-ms 80 --slow-mo-ms 800 --save-every 1 --keep-open
 ```
 
 ---

@@ -1,1 +1,119 @@
-﻿ITPM Assignment 1 - Singlish to Sinhala Transliteration TestingStudent Name: Detunu WijeratneRegistration Number: [IT21XXXXXX]GitHub Repository: [Insert your public repo link here]Project DescriptionThis project focuses on automated accuracy testing of a Singlish-to-Sinhala transliteration tool. It utilizes Playwright to execute 50 negative test cases covering 24 distinct input types, including digital terms, punctuation, and mixed-language phrases.  PrerequisitesTo run this project, you must have the following installed:Python 3.8 or higherNode.js (for Playwright drivers)Installation InstructionsClone the repository:
+#  ITPM Assignment 1 - Singlish to Sinhala Transliteration Testing
+#  Student Name: Wijeratne W.M.D.N
+
+#  Registration Number: IT23566798
+
+#  Project Description
+
+# 🧪 Test Automation for Sinhala Transliteration
+
+This project automates the testing of Sinhala transliteration and translation web applications using **Python + Playwright**. It reads test cases from an Excel file, inputs Singlish text into the web UI, captures the Sinhala output, and compares it with the expected result.
+
+---
+
+## 📌 Features
+
+* ✅ Automated UI testing using Playwright
+* ✅ Reads test cases from Excel (`.xlsx`)
+* ✅ Automatically:
+
+  * Inputs text
+  * Captures output
+  * Compares with expected result
+  * Marks **PASS / FAIL**
+* ✅ Writes results back to Excel
+* ✅ Handles dynamic UI and retries
+
+---
+
+## 🛠️ Technologies Used
+
+* Python 3
+* Playwright
+* OpenPyXL
+
+---
+
+## 📂 Project Structure
+
+```
+it23566798_test_automation/
+│
+├── it23566798_test_automation.py
+├── it23566798_Assignment 1 - Test cases.xlsx
+└── README.md
+```
+
+---
+
+## 📊 Excel Format
+
+Your Excel file should contain columns like:
+
+| TC ID | Input (Singlish) | Expected Output (Sinhala) | Actual Output | Status |
+| ----- | ---------------- | ------------------------- | ------------- | ------ |
+
+* **Input** → Text sent to the website
+* **Expected Output** → Correct Sinhala result
+* **Actual Output** → Filled by script
+* **Status** → PASS / FAIL
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1. Install Python
+
+Make sure Python is installed:
+
+```
+py --version
+```
+
+### 2. Install Dependencies
+
+```
+pip install playwright openpyxl
+playwright install
+```
+
+---
+
+## ▶️ How to Run
+
+### 🔹 For Chat Translator
+
+```
+py test_automation.py --excel "test_automation/Assignment 1 - Test cases.xlsx" --url "https://www.pixelssuite.com/chat-translator" --wait-ms 5000 --type-delay-ms 80 --slow-mo-ms 800 --save-every 1 --keep-open
+```
+
+---
+
+## ⚠️ Important Notes
+
+* ❗ Make sure the Excel file is **closed** before running
+* ❗ Use correct column names (Input / Expected Output)
+* ❗ Internet connection is required
+* ❗ Some failures may occur due to API issues (e.g., *Failed to fetch*)
+
+---
+
+## 🧠 How It Works
+
+1. Reads test cases from Excel
+2. Opens browser using Playwright
+3. Inputs Singlish text into UI
+4. Clicks Translate/Transliterate button
+5. Captures Sinhala output
+6. Compares with expected output
+7. Writes results back to Excel
+
+
+---
+
+## 👨‍💻 Author
+
+Detunu Wijeratne
+
+---
+

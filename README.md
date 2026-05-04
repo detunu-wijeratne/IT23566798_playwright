@@ -1,11 +1,11 @@
 #  ITPM Assignment 1 - Singlish to Sinhala Transliteration Testing
-#  Student Name: Wijeratne W.M.D.N
+##  Student Name: Wijeratne W.M.D.N
 
-#  Registration Number: IT23566798
+##  Registration Number: IT23566798
 
-#  Project Description
+##  Project Description
 
-# 🧪 Test Automation for Sinhala Transliteration
+## 🧪 Test Automation for Sinhala Transliteration
 
 This project automates the testing of Sinhala transliteration and translation web applications using **Python + Playwright**. It reads test cases from an Excel file, inputs Singlish text into the web UI, captures the Sinhala output, and compares it with the expected result.
 
